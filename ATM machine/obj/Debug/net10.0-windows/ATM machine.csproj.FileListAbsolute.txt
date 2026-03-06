@@ -1,0 +1,32 @@
+C:\Users\Clement\source\repos\ATM machine\bin\Debug\net10.0-windows\ATM machine.exe
+C:\Users\Clement\source\repos\ATM machine\bin\Debug\net10.0-windows\ATM machine.deps.json
+C:\Users\Clement\source\repos\ATM machine\bin\Debug\net10.0-windows\ATM machine.runtimeconfig.json
+C:\Users\Clement\source\repos\ATM machine\bin\Debug\net10.0-windows\ATM machine.dll
+C:\Users\Clement\source\repos\ATM machine\bin\Debug\net10.0-windows\ATM machine.pdb
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM_machine.Form1.resources
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM machine.csproj.GenerateResource.cache
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM machine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM machine.AssemblyInfoInputs.cache
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM machine.AssemblyInfo.cs
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM machine.csproj.CoreCompileInputs.cache
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM machine.dll
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\refint\ATM machine.dll
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM machine.pdb
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ATM machine.genruntimeconfig.cache
+C:\Users\Clement\source\repos\ATM machine\obj\Debug\net10.0-windows\ref\ATM machine.dll
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM_machine.Form1.resources
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM machine.csproj.GenerateResource.cache
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM machine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM machine.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM machine.AssemblyInfo.cs
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM machine.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM machine.dll
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\refint\ATM machine.dll
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM machine.pdb
+C:\Users\User\source\repos\ATM Machine\bin\Debug\net10.0-windows\ATM machine.exe
+C:\Users\User\source\repos\ATM Machine\bin\Debug\net10.0-windows\ATM machine.deps.json
+C:\Users\User\source\repos\ATM Machine\bin\Debug\net10.0-windows\ATM machine.runtimeconfig.json
+C:\Users\User\source\repos\ATM Machine\bin\Debug\net10.0-windows\ATM machine.dll
+C:\Users\User\source\repos\ATM Machine\bin\Debug\net10.0-windows\ATM machine.pdb
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ATM machine.genruntimeconfig.cache
+C:\Users\User\source\repos\ATM Machine\obj\Debug\net10.0-windows\ref\ATM machine.dll
